@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Stopwatch</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<main class="container" role="main">
+			<h1 class="title">Stopwatch</h1>
+
+			<div class="card">
+				<div id="display" class="display" aria-live="polite">00:00.00</div>
+
+				<div class="controls">
+					<button id="startPause" class="btn primary" aria-pressed="false">Start</button>
+					<button id="lap" class="btn" disabled>Lap</button>
+					<button id="reset" class="btn" disabled>Reset</button>
+				</div>
+			</div>
+
+			<section class="laps">
+				<h2 class="subtitle">Laps</h2>
+				<ul id="lapsList" class="laps-list" aria-live="polite"></ul>
+			</section>
+
+			<p class="hint">Space: Start/Pause · L: Lap · R: Reset</p>
+		</main>
+
+		<script src="script.js"></script>
+	</body>
+</html>
